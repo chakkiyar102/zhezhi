@@ -687,7 +687,7 @@ export function PapercraftStudio() {
           <div className="flex items-center gap-2.5">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/origamo-logo.png"
+              src="./origamo-logo.png"
               alt="Zhézhǐ"
               className="h-8 w-8 rounded-lg border border-[#c8c3ba] bg-[#f7f5f0] object-cover shadow-xs"
             />
