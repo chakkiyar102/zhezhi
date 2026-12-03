@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+:root {
+  /* Dealt palette: putty-black-teal (tasteskill 2.5) */
+  --p-bg: #dedad3;
+  --p-surface: #d3cec6;
+  --p-panel: #f5f3ee;
+  --p-panel-elevated: #faf9f6;
+  --p-border: #c8c3ba;
+  --p-border-subtle: #e2ded6;
+  --p-ink: #0a0a0a;
+  --p-muted: #55514c;
+  --p-accent: #256f82;
+  --p-accent-hover: #1d5a6a;
+  --p-accent-ink: #ffffff;
+  --p-inv-bg: #0a0a0a;
+  --p-inv-surface: #181818;
+  --p-inv-ink: #dedad3;
+  --p-inv-muted: #93908a;
+
+  --display-tracking: -0.035em;
+}
+
+html,
+body {
+  background: var(--p-bg);
+  color: var(--p-ink);
+  font-family: var(--font-host-grotesk), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-host-grotesk), system-ui, sans-serif;
+  letter-spacing: var(--display-tracking);
+}
+
+.font-mono-tech {
+  font-family: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Architectural drafting-table grid in warm stone putty */
+.drafting-grid {
+  background-color: var(--p-bg);
+  background-image:
+    linear-gradient(to right, rgba(10, 10, 10, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(10, 10, 10, 0.045) 1px, transparent 1px),
+    linear-gradient(to right, rgba(10, 10, 10, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(10, 10, 10, 0.09) 1px, transparent 1px);
+  background-size: 24px 24px, 24px 24px, 120px 120px, 120px 120px;
+}
+
+/* Tactile studio micro-interactions (House Rule 5) */
+.studio-btn {
+  transition: transform 140ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    background-color 140ms ease,
+    border-color 140ms ease,
+    box-shadow 140ms ease;
+}
+.studio-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+.studio-btn:active:not(:disabled) {
+  transform: translateY(0) scale(0.985);
+}
+
+.studio-card {
+  transition: transform 160ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    border-color 160ms ease,
+    background-color 160ms ease,
+    box-shadow 160ms ease;
+}
+.studio-card:hover {
+  transform: translateY(-2px);
+}
+
+@keyframes studio-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.studio-enter {
+  animation: studio-enter 320ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .studio-btn,
+  .studio-card,
+  .studio-enter {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}

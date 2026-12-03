@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.abhiram.origami-builder</string>
+  <key>WorkingDirectory</key>
+  <string>/Users/abhiram/apps/origami-builder-app</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/abhiram/apps/origami-builder-app/node_modules/.bin/next</string>
+    <string>start</string>
+    <string>--hostname</string>
+    <string>0.0.0.0</string>
+    <string>--port</string>
+    <string>3000</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+    <key>NODE_ENV</key>
+    <string>production</string>
+  </dict>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>StandardOutPath</key>
+  <string>/tmp/origami-builder.log</string>
+  <key>StandardErrorPath</key>
+  <string>/tmp/origami-builder.err.log</string>
+</dict>
+</plist>

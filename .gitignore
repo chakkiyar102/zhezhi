@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js
+.next/
+out/
+
+# Local env & secrets
+.env
+.env*.local
+
+# Tooling & OS
+.taste-skill/
+.DS_Store
+*.log

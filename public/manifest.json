@@ -1,0 +1,16 @@
+{
+  "name": "Zhézhǐ",
+  "short_name": "Zhézhǐ",
+  "description": "Turn any photo or idea into a foldable 3D paper model with 1:1 printable PDF sheets.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#dedad3",
+  "theme_color": "#256f82",
+  "icons": [
+    {
+      "src": "/origamo-logo.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
